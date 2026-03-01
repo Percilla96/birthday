@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Happy Birthday</title>
+
+<style>
+body{
+  text-align:center;
+  font-family:Arial;
+  background:linear-gradient(to right,#ff9a9e,#fad0c4);
+  margin-top:80px;
+  overflow:hidden;
+}
+
+h1{
+  font-size:45px;
+  color:white;
+  animation: glow 2s infinite alternate;
+}
+
+@keyframes glow{
+  from{ text-shadow:0 0 10px white; }
+  to{ text-shadow:0 0 25px yellow; }
+}
+
+.cake{
+  font-size:90px;
+  animation:bounce 1s infinite;
+}
+
+@keyframes bounce{
+  0%,100%{transform:translateY(0);}
+  50%{transform:translateY(-20px);}
+}
+
+img{
+  width:220px;
+  border-radius:15px;
+  margin-top:20px;
+}
+</style>
+
+</head>
+
+<body>
+
+<h1>🎉 Happy Birthday 🎉</h1>
+
+<p style="font-size:22px;color:white;">
+Happy Birthday babe! 💖  
+May your day be filled with happiness and smiles.My happiest memory...
+</p>
+
+<div class="cake">🎂</div>
+
+<!-- Image -->
+<img src="https://i.imgur.com/4AiXzf8.jpeg">
+
+<!-- Music -->
+<audio autoplay loop>
+  <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3" type="audio/mpeg">
+</audio>
+
+</body>
+</html>
